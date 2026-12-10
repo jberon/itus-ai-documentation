@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itus AI — Platform Documentation</title>
+    <meta name="description" content="Itus AI was a Charlotte, NC-based AI startup (2023–2026) that built a unified digital workspace platform for healthcare SMBs. Archive and technical documentation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.joshuaberon.com">
+    <meta property="og:title" content="Itus AI — Platform Documentation">
+    <meta property="og:description" content="Itus AI was a Charlotte, NC-based AI startup (2023–2026) that built a unified digital workspace platform for healthcare SMBs. Archive and technical documentation.">
+    <meta property="og:image" content="https://www.joshuaberon.com/images/itus-ai-logo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Itus AI — Platform Documentation">
+    <meta name="twitter:description" content="AI-powered unified digital workspace platform. Charlotte, NC (2023–2026). Archive and technical documentation.">
+    <meta name="twitter:image" content="https://www.joshuaberon.com/images/itus-ai-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-inner">
+            <img src="/images/itus-logo-variant-1.png" alt="Itus AI" class="nav-logo">
+            <span class="nav-subtitle">Platform Archive & Documentation</span>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <img src="/images/itus-ai-logo.png" alt="Itus AI" class="hero-logo">
+            <p class="hero-tagline">Unified Digital Workspace Platform</p>
+            <p class="hero-quote">&ldquo;Clarity in the chaos of modern work.&rdquo;</p>
+            <a href="https://github.com/ariqbailey/itus-ai" target="_blank" rel="noopener noreferrer" class="hero-github-link">View Source Code on GitHub</a>
+            <div class="hero-meta">
+                <span class="badge">2023–2026</span>
+                <span class="badge">Charlotte, NC</span>
+                <span class="badge">AI Productivity</span>
+            </div>
+        </header>
+
+        <nav class="toc">
+            <h2>Contents</h2>
+            <ul>
+                <li><a href="#executive-summary">Executive Summary</a></li>
+                <li><a href="#product-showcase">The Product</a></li>
+                <li><a href="#company-overview">Company Overview</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#origin">Origin Story</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#problem-solution">Problem & Solution</a></li>
+                <li><a href="#features">Platform Features</a></li>
+                <li><a href="#architecture">Technical Architecture</a></li>
+                <li><a href="#integrations">Integrations</a></li>
+                <li><a href="#security">Security & Data Privacy</a></li>
+                <li><a href="#pricing">Business Model & Pricing</a></li>
+                <li><a href="#market">Target Market</a></li>
+                <li><a href="#roadmap">Product Roadmap</a></li>
+                <li><a href="#recognition">Recognition</a></li>
+                <li><a href="#lessons">Lessons & Reflections</a></li>
+            </ul>
+        </nav>
+
+        <section id="executive-summary">
+            <h2>Executive Summary</h2>
+            <p>Itus AI was a Charlotte, NC-based AI startup (2023&ndash;2026) that built a productivity platform designed to unify the fragmented digital workspace. The platform aggregated data across communication tools, file systems, and scheduling platforms into a single AI-powered workspace &mdash; giving employees a streamlined experience and giving leaders visibility into operational patterns.</p>
+            <p>The platform primarily served healthcare SMBs, delivering unlimited access to premium AI models with a privacy-first architecture that ensured customer data was never used to train external AI models.</p>
+            <p>Beyond its core market, the platform gained academic recognition when it was featured in the <strong>Harvard Journal of Sports and Entertainment Law</strong> (Volume 16, Issue 1, 2025), where it was used in a published experiment exploring AI's role in patent obviousness analysis &mdash; highlighting the platform's versatility beyond its original market.</p>
+        </section>
+
+        <section id="product-showcase">
+            <h2>The Product</h2>
+            <p>Screenshots of the Itus AI platform as it appeared during its active period. Click any image to view full size.</p>
+
+            <div class="showcase-gallery">
+                <div class="showcase-card" onclick="openLightbox('/images/itus-ai-chat.png', 'Itus AI — AI Chat Interface')">
+                    <div class="showcase-frame">
+                        <img src="/images/itus-ai-chat.png" alt="Itus AI — AI Chat Interface" class="showcase-img">
+                        <div class="showcase-overlay"><span>Click to expand</span></div>
+                    </div>
+                    <div class="showcase-caption">
+                        <strong>AI Chat Interface</strong>
+                        <p>The core conversational AI workspace. Personalized greeting, suggested prompts, conversation history in the sidebar, and quick-action buttons for common tasks like email summarization and message rewriting.</p>
+                    </div>
+                </div>
+
+                <div class="showcase-card" onclick="openLightbox('/images/itus-ai-dashboard.jpeg', 'Itus AI — Work Digest Dashboard')">
+                    <div class="showcase-frame">
+                        <img src="/images/itus-ai-dashboard.jpeg" alt="Itus AI — Work Digest Dashboard" class="showcase-img">
+                        <div class="showcase-overlay"><span>Click to expand</span></div>
+                    </div>
+                    <div class="showcase-caption">
+                        <strong>Work Digest</strong>
+                        <p>The daily briefing view. An AI-generated Daily Summary and prioritized Action Items gave users a single starting point for their workday &mdash; pulling context from email, calendar, and chat.</p>
+                    </div>
+                </div>
+
+                <div class="showcase-card" onclick="openLightbox('/images/itus-ai-admin.png', 'Itus AI — Admin Portal')">
+                    <div class="showcase-frame">
+                        <img src="/images/itus-ai-admin.png" alt="Itus AI — Admin Portal" class="showcase-img">
+                        <div class="showcase-overlay"><span>Click to expand</span></div>
+                    </div>
+                    <div class="showcase-caption">
+                        <strong>Admin Portal</strong>
+                        <p>The organizational admin view. Activity logs, usage insights, user management, and platform settings &mdash; giving leaders full visibility into how their team used the platform. <em>(Activity log blurred for privacy.)</em></p>
+                    </div>
+                </div>
+
+                <div class="showcase-card" onclick="openLightbox('/images/itus-ai-website.png', 'Itus AI — Marketing Website')">
+                    <div class="showcase-frame">
+                        <img src="/images/itus-ai-website.png" alt="Itus AI — Marketing Website" class="showcase-img">
+                        <div class="showcase-overlay"><span>Click to expand</span></div>
+                    </div>
+                    <div class="showcase-caption">
+                        <strong>Marketing Website</strong>
+                        <p>The public-facing site at itus.ai that introduced the platform&rsquo;s value proposition, features, and pricing to prospective customers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+            <div class="lightbox-inner">
+                <span class="lightbox-close">&times;</span>
+                <img id="lightbox-img" src="" alt="">
+            </div>
+        </div>
+
+        <script>
+        function openLightbox(src, alt) {
+            var lb = document.getElementById('lightbox');
+            var img = document.getElementById('lightbox-img');
+            img.src = src;
+            img.alt = alt;
+            lb.classList.add('active');
+        }
+        </script>
+
+        <section id="company-overview">
+            <h2>Company Overview</h2>
+            <table>
+                <tbody>
+                    <tr><td><strong>Company Name</strong></td><td>Itus AI LLC</td></tr>
+                    <tr><td><strong>Founded</strong></td><td>2023 (closed February 2026)</td></tr>
+                    <tr><td><strong>Headquarters</strong></td><td>Charlotte, North Carolina</td></tr>
+                    <tr><td><strong>Structure</strong></td><td>For-Profit LLC</td></tr>
+                    <tr><td><strong>Website</strong></td><td>itus.ai <em>(no longer active)</em></td></tr>
+                    <tr><td><strong>Platform</strong></td><td>app.itus.ai <em>(no longer active)</em></td></tr>
+                    <tr><td><strong>Contact</strong></td><td>support@itus.ai</td></tr>
+                    <tr><td><strong>LinkedIn</strong></td><td><a href="https://www.linkedin.com/company/itus-ai" target="_blank" rel="noopener noreferrer">Itus AI</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="team">
+            <h2>Team</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="/images/josh-beron.png" alt="Joshua Beron" class="team-headshot">
+                    <h3>Joshua Beron</h3>
+                    <p class="team-role">Co-Founder & CEO</p>
+                    <p>Analytics and product development background. Led business strategy, product vision, and go-to-market.</p>
+                    <a href="https://www.linkedin.com/in/joshua-beron/" target="_blank" rel="noopener noreferrer" class="team-linkedin">LinkedIn &rarr;</a>
+                </div>
+                <div class="team-card">
+                    <img src="/images/ari-bailey.png" alt="Ari Bailey" class="team-headshot">
+                    <h3>Ari Bailey</h3>
+                    <p class="team-role">Co-Founder & CTO</p>
+                    <p>Software engineering background. Built the full-stack platform, cloud infrastructure, and Microsoft integrations.</p>
+                    <a href="https://www.linkedin.com/in/ariqbailey/" target="_blank" rel="noopener noreferrer" class="team-linkedin">LinkedIn &rarr;</a>
+                </div>
+            </div>
+            <p class="team-note">The co-founders are cousins who combined complementary business and technical expertise to build Itus AI from the ground up. What started as evenings-and-weekends work in late 2023 &mdash; sparked by a dinner conversation about the AI adoption gap in SMBs &mdash; grew into a launched platform with Microsoft integrations, academic recognition, and press coverage.</p>
+        </section>
+
+        <section id="origin">
+            <h2>Origin Story</h2>
+            <p>The idea for Itus AI was born over a dinner conversation in late 2023 between cousins Joshua Beron and Ari Bailey. Both had been tracking the AI landscape for years, and they noticed a striking pattern: the rapid adoption of tools like ChatGPT &mdash; which had reached 100 million monthly users in just two months after launch &mdash; was happening largely on personal accounts for work-related purposes.</p>
+            <p>This created a dilemma for employers, particularly small-to-medium sized businesses: either permit unregulated use of AI (risking security and privacy issues) or completely prohibit AI usage (forgoing the benefits of increased efficiency). There was no middle ground.</p>
+            <p>With Joshua's background in analytics and product development and Ari's skills in software engineering, they committed their evenings and weekends to building what they initially named &ldquo;Itus&rdquo; &mdash; an easy-to-use platform designed for managing AI interactions within organizations.</p>
+
+            <h3>What We Built First</h3>
+            <p>The initial product focused on two core components:</p>
+            <div class="card-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+                <div class="card">
+                    <h3>Personalized Chat System</h3>
+                    <p>Tailored to each individual employee, taking into account their specific role and integrating elements of their organization's framework.</p>
+                </div>
+                <div class="card">
+                    <h3>Administrative Portal</h3>
+                    <p>Providing comprehensive analytics for detailed performance insights and recommendations.</p>
+                </div>
+            </div>
+
+            <h3>Early Validation: Rev1 Ventures</h3>
+            <div class="rev1-block">
+                <div class="rev1-text">
+                    <p>The founding team participated in <strong>Rev1 Ventures' Customer Learning Lab</strong>, a collaborative environment with fellow entrepreneurs. The experience shaped two foundational lessons:</p>
+                    <ul>
+                        <li><strong>Build after validation, not before</strong> &mdash; The team initially developed an MVP without fully verifying market need. This taught them the critical importance of aligning solutions with genuine user needs before investing in feature development.</li>
+                        <li><strong>Focus on a niche</strong> &mdash; Their initial approach cast too wide a net. They learned that focusing on a specific market segment was essential for creating meaningful, effective solutions.</li>
+                    </ul>
+                    <p>These early lessons led the team to pivot from heads-down feature delivery to meaningful conversations with potential customers, ultimately shaping the platform into the focused, privacy-first unified workspace it became.</p>
+                </div>
+                <figure class="origin-photo">
+                    <img src="/images/rev1-ventures.jpeg" alt="Ari Bailey and Joshua Beron at Rev1 Ventures" class="origin-photo-img">
+                    <figcaption>Ari Bailey (left) and Joshua Beron (right) at Rev1 Ventures, Columbus, OH</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="timeline">
+            <h2>Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date">Late 2023</span>
+                    <div class="timeline-content">
+                        <h4>Founded</h4>
+                        <p>Born from a dinner conversation between cousins; evenings-and-weekends development begins</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Early 2024</span>
+                    <div class="timeline-content">
+                        <h4>Customer Discovery</h4>
+                        <p>Participated in Rev1 Ventures' Customer Learning Lab; pivoted to customer-first approach</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Mid 2024</span>
+                    <div class="timeline-content">
+                        <h4>Platform Launch</h4>
+                        <p>Core platform launched with AI chat, role-based assistants, and Microsoft integrations</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Dec 2024</span>
+                    <div class="timeline-content">
+                        <h4>Press Coverage</h4>
+                        <p>Featured in Charlotte Business Journal</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">2025</span>
+                    <div class="timeline-content">
+                        <h4>Academic Recognition</h4>
+                        <p>Cited in Harvard Journal of Sports and Entertainment Law (Vol. 16, Issue 1)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">2025</span>
+                    <div class="timeline-content">
+                        <h4>Insights Platform</h4>
+                        <p>Analytics engine built and demonstrated, grounded in Lean Six Sigma and behavioral design</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-item--final">
+                    <span class="timeline-date">Feb 2026</span>
+                    <div class="timeline-content">
+                        <h4>Company Closed</h4>
+                        <p>Platform sunset after two and a half years of building, learning, and shipping</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="problem-solution">
+            <h2>Problem & Solution</h2>
+            <p>The modern knowledge worker operates across a sprawling ecosystem of disconnected tools &mdash; email clients, messaging platforms, cloud drives, calendars, and project management systems. This fragmentation creates several critical challenges:</p>
+            <ul>
+                <li><strong>Context switching</strong> erodes focus and productivity as employees jump between 5&ndash;10+ platforms daily</li>
+                <li><strong>Information silos</strong> prevent teams from accessing the data they need when they need it</li>
+                <li><strong>Operational blind spots</strong> leave leadership unable to identify inefficiencies, bottlenecks, or underutilized resources</li>
+                <li><strong>AI adoption barriers</strong> prevent non-technical teams from benefiting from AI advancements due to complexity and privacy concerns</li>
+                <li><strong>Data privacy risks</strong> arise when employees use consumer AI tools that may train on sensitive business data</li>
+            </ul>
+
+            <h3>How Itus AI Solved It</h3>
+            <p>Itus AI addressed these challenges by building a workspace that securely connected an organization's existing tools and surfaced relevant information through AI assistants.</p>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Unified Workspace</h3>
+                    <p>Aggregated data from email, messaging, file storage, and calendars into a single workspace.</p>
+                </div>
+                <div class="card">
+                    <h3>AI-Powered Prioritization</h3>
+                    <p>Helped employees focus on what mattered most by surfacing and prioritizing tasks.</p>
+                </div>
+                <div class="card">
+                    <h3>Operational Intelligence</h3>
+                    <p>Generated quarterly analytics reports giving leadership visibility into operational challenges.</p>
+                </div>
+                <div class="card">
+                    <h3>Privacy-First Architecture</h3>
+                    <p>Engineered so that AI models did not train on customer data.</p>
+                </div>
+                <div class="card">
+                    <h3>Unlimited AI Access</h3>
+                    <p>Users had no usage caps or throttling on AI model access.</p>
+                </div>
+                <div class="card">
+                    <h3>Accessible to Non-Technical Users</h3>
+                    <p>Designed so any team member could use it, regardless of technical background.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <h2>Platform Features</h2>
+
+            <h3>AI Chat & Assistants</h3>
+            <ul>
+                <li><strong>Customized Chat Experience</strong> &mdash; AI conversations tailored to individual roles and challenges</li>
+                <li><strong>Organizational Chat Sharing</strong> &mdash; Collaborative dialogue tools for team-wide knowledge sharing</li>
+                <li><strong>Integrated Web Search</strong> &mdash; Real-time information retrieval within the chat interface</li>
+                <li><strong>Unlimited Usage</strong> &mdash; Freedom to interact without constraints or degradation</li>
+                <li><strong>File Upload Capabilities</strong> &mdash; Analyze documents and files without AI data training</li>
+                <li><strong>Multi-Model Access</strong> &mdash; Access to premium AI models including OpenAI's latest offerings</li>
+            </ul>
+
+            <h3>Role-Based AI Assistants</h3>
+            <ul>
+                <li><strong>Role-specific system prompts</strong> &mdash; Each assistant was pre-configured with the employee's job title, department, and organization context so responses were immediately relevant</li>
+                <li><strong>Onboarding customization</strong> &mdash; Admins defined role descriptions and organizational priorities that shaped each assistant's behavior</li>
+                <li><strong>Suggested prompts by role</strong> &mdash; The interface surfaced role-appropriate starting prompts (e.g., email summarization for operations staff, policy lookups for compliance teams)</li>
+                <li><strong>Shared organizational context</strong> &mdash; Assistants drew from company-wide context so answers aligned with internal terminology and processes</li>
+            </ul>
+
+            <h3>Analytics & Reporting</h3>
+            <ul>
+                <li><strong>Quarterly Analytics Reports</strong> &mdash; Comprehensive operational analysis delivered to leadership</li>
+                <li><strong>Operational Challenge Identification</strong> &mdash; Highlights bottlenecks, inefficiencies, and areas for improvement</li>
+                <li><strong>Actionable Recommendations</strong> &mdash; Data-driven guidance for strategic decision-making</li>
+                <li><strong>Performance Insights</strong> &mdash; Visibility into team productivity and collaboration patterns</li>
+            </ul>
+
+            <h3>Insights Platform (Analytics Engine)</h3>
+            <p>The Insights Platform was the leadership-facing analytics engine &mdash; an executive dashboard that transformed internal AI chat usage data (&ldquo;chat exhaust&rdquo;) into actionable operational intelligence. The core premise: every question employees ask an AI reveals friction points, knowledge gaps, and process inefficiencies that leadership can act on.</p>
+
+            <h3>The Vision</h3>
+            <p>Using AI not just as a productivity tool, but as an <strong>organizational sensor</strong>. The platform demonstrated that the questions people ask reveal as much &mdash; or more &mdash; about an organization than the answers they receive. It turned the &ldquo;exhaust&rdquo; from AI conversations into a decision intelligence layer that helped leadership see what&rsquo;s really happening on the ground: the questions people are afraid to ask, the processes that create confusion, and the opportunities hiding in everyday friction.</p>
+
+            <h3>Key Features</h3>
+
+            <div class="card-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+                <div class="card">
+                    <h3>AI-Powered Insight Generation</h3>
+                    <p>Used OpenAI to analyze chat logs and automatically categorize them by business function, identify root causes, and suggest interventions based on <strong>Lean Six Sigma principles</strong> (identifying waste types: Waiting, Defects, Overprocessing, etc.).</p>
+                </div>
+                <div class="card">
+                    <h3>Behavioral Design Principles</h3>
+                    <p>Applied <strong>Rory Sutherland&rsquo;s behavioral psychology concepts</strong>: loss aversion framing (hours/week lost, $/month impact), commitment devices (&ldquo;Own This Outcome&rdquo;), visual urgency indicators, and defaults as direction (pre-selected recommended actions).</p>
+                </div>
+                <div class="card">
+                    <h3>Cross-Filterable Dashboard</h3>
+                    <p>Interactive charts and metrics updating in real-time. Filterable by topic, date range, or role. Loaded with nearly 3,000 real chat records covering almost 2 years of organizational conversations.</p>
+                </div>
+                <div class="card">
+                    <h3>Deep Dive Briefings</h3>
+                    <p>One-click executive summaries with root cause analysis, behavioral friction indicators, affected roles, and recommended interventions with impact justification.</p>
+                </div>
+                <div class="card">
+                    <h3>State Expansion Planning</h3>
+                    <p>Comprehensive market analysis tool with 50-state coverage, auto-generated opportunity scoring, pipeline tracking (Target &rarr; Research &rarr; Evaluation &rarr; Active), interactive KPI cards, and export/share functionality.</p>
+                </div>
+            </div>
+
+            <h3>Insights Platform Tech Stack</h3>
+            <table>
+                <thead>
+                    <tr><th>Component</th><th>Technology</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Frontend</td><td>React + TypeScript</td></tr>
+                    <tr><td>Backend</td><td>Express</td></tr>
+                    <tr><td>Database</td><td>PostgreSQL</td></tr>
+                    <tr><td>AI</td><td>OpenAI API</td></tr>
+                    <tr><td>Styling</td><td>Tailwind CSS + shadcn/ui components</td></tr>
+                    <tr><td>Animations</td><td>Framer Motion</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="architecture">
+            <h2>Technical Architecture</h2>
+            <p>Itus AI was built on a modern, secure cloud infrastructure designed for reliability, performance, and data privacy.</p>
+            <h3>Core Platform Stack</h3>
+            <table>
+                <thead>
+                    <tr><th>Component</th><th>Technology</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Frontend</td><td>Svelte</td></tr>
+                    <tr><td>Backend</td><td>SvelteKit</td></tr>
+                    <tr><td>Database / ORM</td><td>PocketBase</td></tr>
+                    <tr><td>Component Library</td><td>Skeleton</td></tr>
+                    <tr><td>AI</td><td>OpenAI API</td></tr>
+                    <tr><td>Deployment</td><td>Dokku on Hetzner VPS</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Infrastructure & Services</h3>
+            <table>
+                <thead>
+                    <tr><th>Component</th><th>Provider / Technology</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Cloud Hosting</td><td>Hetzner Online GmbH</td><td>VPS hosting and storage services</td></tr>
+                    <tr><td>CDN & Security</td><td>Cloudflare, Inc.</td><td>TLS protection, DDoS mitigation, edge CDN</td></tr>
+                    <tr><td>AI Models</td><td>OpenAI, L.L.C.</td><td>Large language model processing</td></tr>
+                    <tr><td>Email Services</td><td>MailerSend</td><td>Transactional email communications</td></tr>
+                    <tr><td>Error Tracking</td><td>Sentry</td><td>Error tracking and handling services</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Architecture Principles</h3>
+            <ul>
+                <li><strong>Privacy by Design</strong> &mdash; AI models engineered to never train on customer data</li>
+                <li><strong>Organic Chat Flows</strong> &mdash; Continuous, natural conversation experiences without data leakage</li>
+                <li><strong>Secure Data Aggregation</strong> &mdash; Encrypted connections to all integrated workplace tools</li>
+                <li><strong>Scalable Infrastructure</strong> &mdash; Cloud-native architecture supporting startups to enterprises</li>
+                <li><strong>Browser-Based Access</strong> &mdash; No software installation required</li>
+            </ul>
+
+        </section>
+
+        <section id="integrations">
+            <h2>Integrations</h2>
+            <p>Itus AI integrated directly with Microsoft Outlook and Microsoft Teams &mdash; the core communication tools used by its healthcare SMB customers &mdash; to create a unified data layer:</p>
+            <table>
+                <thead>
+                    <tr><th>Integration</th><th>Category</th><th>Capabilities</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Microsoft Outlook</td><td>Email</td><td>Email aggregation, calendar sync, contact access</td></tr>
+                    <tr><td>Microsoft Teams</td><td>Communication</td><td>Team messaging, channel data, collaboration context</td></tr>
+                </tbody>
+            </table>
+            <h3>Planned / In Development</h3>
+            <table>
+                <thead>
+                    <tr><th>Integration</th><th>Category</th><th>Capabilities</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Slack</td><td>Communication</td><td>Workspace messaging, channel history, file sharing</td></tr>
+                    <tr><td>Google Drive</td><td>File Storage</td><td>Document access, file management, shared drives</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Integration Philosophy</h3>
+            <ul>
+                <li><strong>Secure connection protocols</strong> &mdash; All integrations used encrypted, authenticated connections</li>
+                <li><strong>Read-focused access</strong> &mdash; Built to surface and organize information, not modify source data</li>
+                <li><strong>Contextual aggregation</strong> &mdash; Combined data from multiple systems into a unified view</li>
+                <li><strong>Minimal permissions</strong> &mdash; Requested only the access necessary for each integration's functionality</li>
+            </ul>
+        </section>
+
+        <section id="security">
+            <h2>Security & Data Privacy</h2>
+            <p>Data security was a foundational principle, not an afterthought.</p>
+
+            <h3>Privacy Commitments</h3>
+            <ul>
+                <li>Customer data was <strong>never used to train external AI models</strong></li>
+                <li>Encryption for data in transit and at rest</li>
+                <li>Subprocessor transparency with a published list of all data handlers</li>
+                <li>Commercially acceptable security measures for personal data protection</li>
+            </ul>
+
+            <h3>Subprocessors</h3>
+            <p>All third-party data handlers were disclosed transparently. See <a href="#architecture">Technical Architecture</a> for the full infrastructure stack.</p>
+        </section>
+
+        <section id="pricing">
+            <h2>Business Model & Pricing</h2>
+            <p>Itus AI operated on a transparent, subscription-based model with no hidden fees.</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Monthly</h3>
+                    <div class="price">$30<span>/user/month</span></div>
+                    <p>No annual commitment. Full access, cancel anytime.</p>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Annual</h3>
+                    <div class="price">$25<span>/user/month</span></div>
+                    <p>Annual commitment. 17% savings over monthly plan.</p>
+                </div>
+                <div class="pricing-card">
+                    <h3>Free Trial</h3>
+                    <div class="price">$0<span> for 2 weeks</span></div>
+                    <p>Full platform access for evaluation. No commitment.</p>
+                </div>
+            </div>
+
+            <h3>Every Plan Included</h3>
+            <ul>
+                <li>Unlimited access to premium AI models</li>
+                <li>Workspace integrations (Outlook and Teams; Slack and Google Drive were planned)</li>
+                <li>Quarterly analytics reports with operational insights</li>
+                <li>Comprehensive onboarding and training</li>
+                <li>Dedicated support</li>
+                <li>Role-based AI assistant customization</li>
+            </ul>
+        </section>
+
+        <section id="market">
+            <h2>Target Market & Industry Applications</h2>
+            <p>Primary market: healthcare small-to-medium businesses (SMBs) seeking to improve workplace productivity without the complexity and cost of enterprise-grade solutions.</p>
+            <table>
+                <thead>
+                    <tr><th>Industry</th><th>Focus</th><th>Use Cases</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Healthcare</td><td>Primary</td><td>Staff coordination, operational efficiency, compliance workflows</td></tr>
+                    <tr><td>Education</td><td>Secondary</td><td>Administrative productivity, cross-department communication</td></tr>
+                    <tr><td>IT Staffing</td><td>Secondary</td><td>Candidate pipeline management, team coordination</td></tr>
+                    <tr><td>Product Development</td><td>Secondary</td><td>Sprint management, cross-functional collaboration</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Market Context</h3>
+            <p>The following industry data points informed the product thesis and go-to-market strategy. These are third-party research findings, not Itus AI metrics:</p>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">40%</div>
+                    <div class="metric-label">Higher Efficiency</div>
+                    <p>Generative AI boosts skilled workers' output by 40%.</p>
+                    <cite>MIT Sloan Management Review, 2023</cite>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">86%</div>
+                    <div class="metric-label">of IT Leaders</div>
+                    <p>Expected generative AI to play a prominent role in their organizations.</p>
+                    <cite>Salesforce, 2023</cite>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">64%</div>
+                    <div class="metric-label">of Businesses</div>
+                    <p>Believed AI would help increase their productivity.</p>
+                    <cite>Forbes Advisor, 2023</cite>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">180M+</div>
+                    <div class="metric-label">People</div>
+                    <p>Were already using leading AI services independently.</p>
+                    <cite>Exploding Topics, 2024</cite>
+                </div>
+            </div>
+        </section>
+
+        <section id="roadmap">
+            <h2>Product Roadmap (Planned)</h2>
+            <p>The following features were in development or planned prior to shutdown:</p>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Dedicated File Repositories</h3>
+                    <p>Team-specific document management and collaboration tools with tailored knowledge repositories.</p>
+                </div>
+                <div class="card">
+                    <h3>AI Education Experience</h3>
+                    <p>Personalized learning modules to elevate team AI fluency and analyze usage patterns.</p>
+                </div>
+                <div class="card">
+                    <h3>Multi-Model AI Capabilities</h3>
+                    <p>Expanded model options beyond OpenAI for flexibility across different use cases.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="recognition">
+            <h2>Recognition</h2>
+
+            <h3>Harvard Journal of Sports and Entertainment Law</h3>
+            <p>Itus AI was featured in the <strong>Harvard Journal of Sports and Entertainment Law</strong> (Volume 16, Issue 1, 2025) in a peer-reviewed article by Professor Max Stul Oppenheimer titled <em>&ldquo;The Artificial Intelligence Solution to the Patent Obviousness Problem.&rdquo;</em></p>
+
+            <h3>The Research</h3>
+            <p>The article addresses one of patent law's most persistent challenges: determining whether an invention is &ldquo;obvious&rdquo; under 35 U.S.C. &sect; 103. Obviousness is the most common reason patent claims are rejected, yet the standard remains highly subjective &mdash; prone to hindsight bias and inconsistency across examiners and courts.</p>
+            <p>Professor Oppenheimer proposed using AI tools to introduce objectivity and predictability into the obviousness analysis. The article outlines the history and challenges of obviousness determinations, proposes AI as a solution to reduce subjectivity, and demonstrates the feasibility of the approach through an experiment.</p>
+
+            <h3>The Experiment</h3>
+            <p>The Itus AI platform was put to the test in an experiment using the landmark <strong>Graham v. John Deere Co.</strong> case &mdash; one of the foundational Supreme Court decisions establishing the modern framework for patent obviousness. The results showed how AI can bring more <strong>consistency and clarity</strong> to patent analysis, demonstrating the practical feasibility of integrating AI tools into the patent prosecution process.</p>
+
+            <h3>Significance</h3>
+            <ul>
+                <li>The platform's AI capabilities were validated beyond workplace productivity, demonstrating versatility in specialized domains like legal analysis</li>
+                <li>Being featured in a Harvard-published journal provides peer-reviewed academic recognition of the platform's technology</li>
+                <li>The research contributes to the broader conversation about AI's role in improving objectivity within complex professional decision-making</li>
+            </ul>
+
+            <blockquote>
+                <p><strong>Full Citation:</strong> Oppenheimer, Max Stul. &ldquo;The Artificial Intelligence Solution to the Patent Obviousness Problem.&rdquo; <em>Harvard Journal of Sports and Entertainment Law</em>, Vol. 16, Issue 1 (2025), pp. 151&ndash;182.</p>
+                <cite><a href="https://journals.law.harvard.edu/jsel/wp-content/uploads/sites/78/2025/02/Volume-16-Issue-1-Max-Oppenheimer.pdf" target="_blank">Read the full article &rarr;</a></cite>
+            </blockquote>
+
+
+            <h3>Press</h3>
+            <ul>
+                <li><strong>Charlotte Business Journal</strong> (December 2024) &mdash; Featured article: <em>&ldquo;AI startup aims to transform businesses in Charlotte&rdquo;</em></li>
+            </ul>
+        </section>
+
+        <section id="lessons" class="lessons-section">
+            <h2>Lessons & Reflections</h2>
+
+            <h3>What Itus AI Demonstrated</h3>
+            <ol>
+                <li><strong>Privacy-first AI is viable</strong> &mdash; It's possible to deliver powerful AI capabilities while maintaining strict data privacy, proving that businesses don't have to choose between intelligence and security.</li>
+                <li><strong>SMBs need AI, not complexity</strong> &mdash; Small and medium businesses are eager to adopt AI but need solutions that abstract away technical complexity and integrate with existing workflows.</li>
+                <li><strong>Operational transparency drives better decisions</strong> &mdash; Quarterly analytics reports that surface operational challenges gave leaders visibility they previously lacked.</li>
+                <li><strong>Unlimited access builds trust</strong> &mdash; Offering AI model access without usage caps or throttling encouraged deeper platform adoption.</li>
+                <li><strong>Unified workspaces reduce friction</strong> &mdash; Aggregating data across email, messaging, file storage, and calendars meaningfully reduced context switching.</li>
+                <li><strong>AI platforms have cross-industry potential</strong> &mdash; The Harvard Journal citation demonstrated that a platform built for workplace productivity could deliver meaningful value in specialized domains like patent law.</li>
+            </ol>
+
+            <h3>Key Achievements</h3>
+            <ul>
+                <li>Built and launched a fully functional AI productivity platform from concept to production</li>
+                <li>Secured integrations with Microsoft Outlook and Teams (Slack and Google Drive planned)</li>
+                <li>Developed a privacy-first architecture ensuring zero AI training on customer data</li>
+                <li>Designed and implemented role-based AI assistants with organizational chat sharing</li>
+                <li>Created a quarterly analytics reporting system delivering actionable operational insights</li>
+                <li>Established transparent pricing with unlimited AI model access</li>
+                <li>Cited in the Harvard Journal of Sports and Entertainment Law for demonstrating AI's feasibility in patent analysis</li>
+                <li>Featured in Charlotte Business Journal as a notable local tech startup</li>
+                <li>Deployed a scalable, cloud-native infrastructure on Hetzner with Cloudflare security</li>
+            </ul>
+
+            <h3>Why We Shut Down</h3>
+            <p>There was no single failure &mdash; it was the compounding weight of several realities:</p>
+            <ul>
+                <li><strong>Market timing</strong> &mdash; While SMBs recognized the value of AI, many weren&rsquo;t ready to commit budget to a new platform when free tools like ChatGPT were &ldquo;good enough&rdquo; for their immediate needs.</li>
+                <li><strong>Sales cycle length</strong> &mdash; Healthcare organizations move slowly. The compliance reviews, procurement processes, and stakeholder buy-in required to close deals stretched timelines far beyond what a bootstrapped startup could sustain.</li>
+                <li><strong>Resource constraints</strong> &mdash; As a two-person founding team working evenings and weekends (and eventually full-time), we were building product, selling, supporting customers, and handling operations simultaneously. That&rsquo;s a pace that&rsquo;s hard to maintain indefinitely.</li>
+                <li><strong>Competitive landscape</strong> &mdash; The AI workspace category evolved rapidly. By 2025, larger players with deeper pockets were entering the space with similar value propositions.</li>
+            </ul>
+
+            <h3>What We&rsquo;d Do Differently</h3>
+            <ul>
+                <li><strong>Validate with paying customers before building</strong> &mdash; Our Rev1 Ventures experience taught us this lesson early, but it bears repeating. Letters of intent and verbal interest aren&rsquo;t the same as signed contracts.</li>
+                <li><strong>Start even narrower</strong> &mdash; We niched into healthcare SMBs, but in retrospect, we could have gone even tighter &mdash; a single workflow in a single type of practice &mdash; and expanded from there.</li>
+                <li><strong>Prioritize revenue over features</strong> &mdash; We built a sophisticated product. But sophistication doesn&rsquo;t pay the bills &mdash; solving one painful problem for one customer does.</li>
+            </ul>
+
+            <h3>What We&rsquo;re Proud Of</h3>
+            <p>Despite the outcome, we built something real. A fully functional, privacy-first AI platform. Microsoft integrations. An analytics engine grounded in Lean Six Sigma and behavioral psychology. A product that caught the attention of a Harvard researcher. And most importantly, we went from dinner-table idea to launched product to academic citation &mdash; as two cousins working out of our apartments. That&rsquo;s a story worth telling.</p>
+        </section>
+
+
+        <footer>
+            <p>Itus AI LLC<br>2023&ndash;2026</p>
+            <p class="footer-note">This document serves as a comprehensive record of the Itus AI platform, its architecture, capabilities, and impact.</p>
+        </footer>
+    </main>
+</body>
+</html>
