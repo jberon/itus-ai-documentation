@@ -390,7 +390,7 @@ Expanded model options beyond OpenAI — providing flexibility to leverage the b
 
 ### Harvard Journal of Sports and Entertainment Law
 
-Itus AI was featured in the **Harvard Journal of Sports and Entertainment Law** (Volume 16, Issue 1, 2025) in a peer-reviewed article by Professor Max Stul Oppenheimer titled *"The Artificial Intelligence Solution to the Patent Obviousness Problem."*
+Itus AI was featured in the **Harvard Journal of Sports and Entertainment Law** (Volume 16, Issue 1, 2025) in an article by Professor Max Stul Oppenheimer titled *"The Artificial Intelligence Solution to the Patent Obviousness Problem."*
 
 #### The Research
 
@@ -407,7 +407,7 @@ The Itus AI platform was put to the test in an experiment using the landmark **G
 This academic citation carries meaningful implications for Itus AI:
 
 - The platform's AI capabilities were validated beyond workplace productivity, demonstrating versatility in specialized domains like legal analysis
-- Being featured in a Harvard-published journal provides peer-reviewed academic recognition of the platform's technology
+- Being featured in a Harvard-published journal provides academic recognition of the platform's technology
 - The research contributes to the broader conversation about AI's role in improving objectivity within complex professional decision-making
 
 > **Full Citation**: Oppenheimer, Max Stul. "The Artificial Intelligence Solution to the Patent Obviousness Problem." *Harvard Journal of Sports and Entertainment Law*, Vol. 16, Issue 1 (2025), pp. 151–182.
